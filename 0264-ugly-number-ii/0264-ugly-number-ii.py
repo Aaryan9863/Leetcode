@@ -1,5 +1,6 @@
 class Solution(object):
     def nthUglyNumber(self, n):
+        # MUST REDO :( (DP)
         h = [1]
         i = j = k = 0
         for _ in range(n - 1):
