@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
+| [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 ## Math
 |  |
 | ------- |
@@ -28,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
