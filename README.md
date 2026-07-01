@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
