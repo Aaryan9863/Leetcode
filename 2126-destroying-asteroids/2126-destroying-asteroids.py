@@ -5,5 +5,7 @@ class Solution:
             if mass<i:
                 return False
             mass+=i
+            if mass>=10**5:
+                return True
         return True
         
