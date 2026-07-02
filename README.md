@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
+| [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
+| [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Aaryan9863/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -82,6 +84,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/Aaryan9863/Leetcode/tree/master/3776-minimum-moves-to-balance-circular-array) |
+## Stack
+|  |
+| ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 <!---LeetCode Topics End-->
