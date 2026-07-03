@@ -1,4 +1,3 @@
-import math
 class Solution:
     def minOperations(self, nums: List[int]) -> int:
         count1=0
