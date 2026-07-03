@@ -1,26 +1,25 @@
+from typing import List
+
 class Solution:
     def intersectionSizeTwo(self, intervals: List[List[int]]) -> int:
         #Must Redo (Testcase 116 is Important)
-        intervals.sort(key = lambda x:(x[1],-x[0]))
-        nums = []
-        ans = 0
-        for i in intervals:
-            start = i[0]
-            end = i[1]
-            count = 0
-            for j in range(len(nums)):
-                if nums[j]>=start and nums[j]<=end:
-                    count +=1
-                    if count==2:
-                        break
-            if count ==0:
-                nums.append(end-1)
-                nums.append(end)
-                ans +=2
-            elif count ==1:
-                nums.append(end)
-                ans +=1
-        return ans
-                    
-
-            
+        n = len(intervals)
+        if n == 0:
+            return 0
+        intervals.sort(key=lambda x: (x[1], x[0]))
+        res = []
+        res.append(intervals[0][1] - 1)
+        res.append(intervals[0][1])
+        for i in range(1, n):
+            start = intervals[i][0]
+            end = intervals[i][1]
+            last = res[-1]
+            second_last = res[-2]
+            if start > last:
+                res.append(end - 1)
+                res.append(end)
+            elif start == last:
+                res.append(end)
+            elif start > second_last:
+                res.append(end)
+        return len(res)
