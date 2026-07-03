@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Aaryan9863/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
+| [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Aaryan9863/Leetcode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Aaryan9863/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+| [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/Aaryan9863/Leetcode/tree/master/3776-minimum-moves-to-balance-circular-array) |
 ## Stack
@@ -107,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
