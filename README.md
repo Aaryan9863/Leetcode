@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Aaryan9863/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/Aaryan9863/Leetcode/tree/master/3776-minimum-moves-to-balance-circular-array) |
@@ -122,4 +123,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Aaryan9863/Leetcode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 <!---LeetCode Topics End-->
