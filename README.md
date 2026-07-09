@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
+| [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
@@ -118,10 +119,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Aaryan9863/Leetcode/tree/master/0155-min-stack) |
+| [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 ## Number Theory
 |  |
