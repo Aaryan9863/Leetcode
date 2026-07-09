@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Aaryan9863/Leetcode/tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -203,4 +205,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Aaryan9863/Leetcode/tree/master/0155-min-stack) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 <!---LeetCode Topics End-->
