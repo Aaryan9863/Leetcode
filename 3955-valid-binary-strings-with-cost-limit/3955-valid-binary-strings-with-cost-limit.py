@@ -1,7 +1,7 @@
 class Solution:
     def generateValidStrings(self, n: int, k: int) -> list[str]:
-        ans = []
-        s = []
+        ans=[]
+        s=[]
         def solve(i,k):
             if k<0:
                 return
