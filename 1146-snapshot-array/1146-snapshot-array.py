@@ -1,5 +1,4 @@
 class SnapshotArray:
-
     def __init__(self, length: int):
         self.arr = [0] * length
         self.current_snap_id = 0
