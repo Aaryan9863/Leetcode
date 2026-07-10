@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Aaryan9863/Leetcode/tree/master/0684-redundant-connection) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Aaryan9863/Leetcode/tree/master/0684-redundant-connection) |
@@ -209,11 +212,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Aaryan9863/Leetcode/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/Aaryan9863/Leetcode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
 ## Tree
