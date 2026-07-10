@@ -1,5 +1,6 @@
 class Solution:
     def countPaths(self, grid: List[List[int]]) -> int:
+        #SIMILAR QUESTION AS LEETCODE 329
         #MUST REDO (DP + DFS)
         row, col = len(grid), len(grid[0])
         ans = 0
