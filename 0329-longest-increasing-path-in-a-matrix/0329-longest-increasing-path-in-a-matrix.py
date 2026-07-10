@@ -1,5 +1,6 @@
 class Solution:
     def longestIncreasingPath(self, matrix: List[List[int]]) -> int:
+        #MUST REDO (DP + DFS)
         row, col = len(matrix), len(matrix[0])
         ans = 0
         memo = {}
