@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryan9863/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Math
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Aaryan9863/Leetcode/tree/master/0155-min-stack) |
+| [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Brainteaser
 |  |
@@ -277,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Aaryan9863/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
+## Binary Search
+|  |
+| ------- |
+| [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 <!---LeetCode Topics End-->
