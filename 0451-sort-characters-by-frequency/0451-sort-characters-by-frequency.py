@@ -1,20 +1,7 @@
 class Solution:
     def frequencySort(self, s: str) -> str:
-        #Method 1 (Using Sort)
+        #Method 1 Better TC (Using Sort) [My First Solution]
         """
-        ht = {}
-        for char in s:
-            ht[char] = ht.get(char, 0) + 1
-        buckets = [[] for _ in range(len(s) + 1)]
-        for char, freq in ht.items():
-            buckets[freq].append(char)
-        ans = []
-        for freq in range(len(buckets) - 1, 0, -1):
-            for char in buckets[freq]:
-                ans.append(char * freq)
-        return "".join(ans)
-        """
-        #Method 2 (Without Sorting)
         ht={}
         ans=""
         for i in s:
@@ -26,3 +13,17 @@ class Solution:
         for i in ht:
             ans+=i*ht[i]
         return ans
+        """
+        #Method 2 TC not good (Without Sorting)
+        ht = {}
+        for char in s:
+            ht[char] = ht.get(char, 0) + 1
+        buckets = [[] for _ in range(len(s) + 1)]
+        for char, freq in ht.items():
+            buckets[freq].append(char)
+        ans = []
+        for freq in range(len(buckets) - 1, 0, -1):
+            for char in buckets[freq]:
+                ans.append(char * freq)
+        return "".join(ans)
+        
