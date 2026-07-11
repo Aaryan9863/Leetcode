@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
+| [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Aaryan9863/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Aaryan9863/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
+| [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+| [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 ## Hash Function
 |  |
