@@ -1,9 +1,9 @@
 class Solution:
     def triangularSum(self, nums: List[int]) -> int:
-        last=nums
-        for i in range(len(nums)-1,0,-1):
-            res=[0]*i
-            for i in range(i):
-                res[i]=(last[i]+last[i+1])%10
-            last=res
-        return last[0]
+        l = len(nums)
+        while l > 0:
+            s = 0
+            for i in range(l-1):
+                nums[i] = (nums[i] + nums[i+1]) % 10
+            l-=1
+        return nums[0]
