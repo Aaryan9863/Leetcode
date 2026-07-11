@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/Aaryan9863/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [0989-add-to-array-form-of-integer](https://github.com/Aaryan9863/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0343-integer-break](https://github.com/Aaryan9863/Leetcode/tree/master/0343-integer-break) |
 | [0445-add-two-numbers-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0989-add-to-array-form-of-integer](https://github.com/Aaryan9863/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Aaryan9863/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
