@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
 | [0303-range-sum-query-immutable](https://github.com/Aaryan9863/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Aaryan9863/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0343-integer-break](https://github.com/Aaryan9863/Leetcode/tree/master/0343-integer-break) |
 | [0445-add-two-numbers-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/Aaryan9863/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Aaryan9863/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
