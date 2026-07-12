@@ -14,9 +14,9 @@ class Solution:
         return ans
         """
         #Method 2 (Optimized Solution)
-        d = {}
-        res = []
-        for i, s in enumerate(groupSizes):
+        d={}
+        res=[]
+        for i,s in enumerate(groupSizes):
             if s not in d:
                 d[s] = []
             d[s].append(i)
