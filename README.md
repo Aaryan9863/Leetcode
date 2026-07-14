@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Aaryan9863/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1817-finding-the-users-active-minutes](https://github.com/Aaryan9863/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/Aaryan9863/Leetcode/tree/master/0343-integer-break) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Backtracking
 |  |
