@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1381-design-a-stack-with-increment-operation](https://github.com/Aaryan9863/Leetcode/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1817-finding-the-users-active-minutes](https://github.com/Aaryan9863/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Aaryan9863/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Hash Table
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Aaryan9863/Leetcode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Aaryan9863/Leetcode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
@@ -327,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Memoization
 |  |
