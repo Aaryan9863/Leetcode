@@ -1,5 +1,7 @@
 class Solution:
     def arrayRankTransform(self, arr: List[int]) -> List[int]:
+        #Using Binary Search
+        """
         new = sorted(list(set(arr)))
         size = len(new)
         res = []
@@ -16,3 +18,15 @@ class Solution:
                 else:
                     left = mid + 1 
         return res 
+        """
+        #Using Hashmap
+        temp=sorted(set(arr))
+        rank=1
+        h={}
+        for i in temp:
+            h[i]=rank
+            rank+=1
+        ans=[]
+        for  num in arr:
+            ans.append(h[num])
+        return ans
