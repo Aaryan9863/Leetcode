@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/Aaryan9863/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Aaryan9863/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/Aaryan9863/Leetcode/tree/master/0343-integer-break) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Backtracking
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0757-set-intersection-size-at-least-two](https://github.com/Aaryan9863/Leetcode/tree/master/0757-set-intersection-size-at-least-two) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Aaryan9863/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Aaryan9863/Leetcode/tree/master/0704-binary-search) |
 | [0888-fair-candy-swap](https://github.com/Aaryan9863/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1146-snapshot-array](https://github.com/Aaryan9863/Leetcode/tree/master/1146-snapshot-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Hash Function
 |  |
 | ------- |
