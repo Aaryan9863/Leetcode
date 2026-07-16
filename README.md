@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Aaryan9863/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Aaryan9863/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
