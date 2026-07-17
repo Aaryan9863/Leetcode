@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0926-flip-string-to-monotone-increasing](https://github.com/Aaryan9863/Leetcode/tree/master/0926-flip-string-to-monotone-increasing) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Aaryan9863/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryan9863/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Aaryan9863/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Aaryan9863/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Aaryan9863/Leetcode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/Aaryan9863/Leetcode/tree/master/0461-hamming-distance) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Aaryan9863/Leetcode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Aaryan9863/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
