@@ -7,7 +7,7 @@ public:
             if(r<i){
                 return false;
             }
-            r=std::max(r,i+nums[i]);
+            r=max(r,i+nums[i]);
         }
         return true; 
     }
