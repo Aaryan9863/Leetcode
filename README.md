@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3693-climbing-stairs-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/Aaryan9863/Leetcode/tree/master/3877-minimum-removals-to-achieve-target-xor) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Aaryan9863/Leetcode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Aaryan9863/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/Aaryan9863/Leetcode/tree/master/3877-minimum-removals-to-achieve-target-xor) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Depth-First Search
 |  |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Memoization
 |  |
