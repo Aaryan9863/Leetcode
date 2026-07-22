@@ -9,7 +9,7 @@ class Solution:
         node = root
         while node and node.val!=val:
             if val<node.val:
-                node = node.left
+                node=node.left
             else:
-                node = node.right
+                node=node.right
         return node
