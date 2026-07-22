@@ -398,10 +398,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Aaryan9863/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Aaryan9863/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Linked List
 |  |
 | ------- |
@@ -482,4 +484,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Aaryan9863/Leetcode/tree/master/0164-maximum-gap) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Aaryan9863/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
