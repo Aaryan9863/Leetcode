@@ -13,6 +13,6 @@ class Solution:
             if d[i]%2==0:
                 ans+=d[i]
             else:
-                ans+=(d[i]//2)*2
+                ans+=d[i]-1
                 odd=True
         return ans+int(odd)
