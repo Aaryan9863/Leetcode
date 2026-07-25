@@ -5,10 +5,7 @@ class Solution:
         ans=0
         odd=False
         for i in s:
-            if i not in d:
-                d[i]=1
-            else:
-                d[i]+=1
+            d[i] = d.get(i,0)+1
         for i in d:
             if d[i]%2==0:
                 ans+=d[i]
