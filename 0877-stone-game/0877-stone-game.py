@@ -1,5 +1,7 @@
 class Solution:
     def stoneGame(self, piles: List[int]) -> bool:
+        #DP
+        """
         memo={}
         def dp(i,j):
             if i>j: 
@@ -9,3 +11,6 @@ class Solution:
             memo[(i,j)]=max(piles[i]-dp(i+1,j),piles[j]-dp(i,j-1))
             return memo[(i,j)]
         return dp(0,len(piles)-1)>0
+        """
+        #One Liner
+        return True
