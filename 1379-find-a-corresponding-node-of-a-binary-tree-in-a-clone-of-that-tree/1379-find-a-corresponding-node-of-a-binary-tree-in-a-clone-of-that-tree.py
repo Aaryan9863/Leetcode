@@ -7,6 +7,8 @@
 
 class Solution:
     def getTargetCopy(self, original: TreeNode, cloned: TreeNode, target: TreeNode) -> TreeNode:
+        #Method 1
+        """
         ans=0
         def solve(node):
             nonlocal ans
@@ -19,3 +21,10 @@ class Solution:
             solve(node.right)
         solve(cloned)
         return ans
+        """
+        #Method 2
+        if not original:
+            return None
+        if original is target:
+            return cloned
+        return self.getTargetCopy(original.left,cloned.left,target) or self.getTargetCopy(original.right,cloned.right,target)
