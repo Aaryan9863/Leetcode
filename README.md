@@ -420,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Aaryan9863/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1306-jump-game-iii](https://github.com/Aaryan9863/Leetcode/tree/master/1306-jump-game-iii) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Aaryan9863/Leetcode/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Breadth-First Search
 |  |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Aaryan9863/Leetcode/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/Aaryan9863/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1306-jump-game-iii](https://github.com/Aaryan9863/Leetcode/tree/master/1306-jump-game-iii) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Aaryan9863/Leetcode/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Topological Sort
 |  |
@@ -469,11 +471,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Aaryan9863/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Aaryan9863/Leetcode/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Aaryan9863/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/Aaryan9863/Leetcode/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Linked List
 |  |
 | ------- |
