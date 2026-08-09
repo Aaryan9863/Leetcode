@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Aaryan9863/Leetcode/tree/master/0009-palindrome-number) |
+| [0060-permutation-sequence](https://github.com/Aaryan9863/Leetcode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/Aaryan9863/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Aaryan9863/Leetcode/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0258-add-digits) |
@@ -592,4 +593,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Aaryan9863/Leetcode/tree/master/0877-stone-game) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/Aaryan9863/Leetcode/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
