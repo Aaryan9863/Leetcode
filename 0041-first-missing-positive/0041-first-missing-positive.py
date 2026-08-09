@@ -1,5 +1,6 @@
 class Solution:
     def firstMissingPositive(self, nums: List[int]) -> int:
+        #Without Extra Space
         size=len(nums)
         for i in range(size):
             if nums[i]<=0 or nums[i]>size:
