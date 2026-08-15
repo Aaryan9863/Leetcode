@@ -13,3 +13,4 @@ class Solution:
                 if newarr[i]-newarr[j]==newarr[i]:
                     ans=max(ans,sizearr[i]*sizearr[j])
         return ans
+        #Redo Later with Bit Masking
