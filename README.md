@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Aaryan9863/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Aaryan9863/Leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
+| [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Aaryan9863/Leetcode/tree/master/2029-stone-game-ix) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Aaryan9863/Leetcode/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryan9863/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Aaryan9863/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Aaryan9863/Leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aaryan9863/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/Aaryan9863/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1402-reducing-dishes](https://github.com/Aaryan9863/Leetcode/tree/master/1402-reducing-dishes) |
 | [1833-maximum-ice-cream-bars](https://github.com/Aaryan9863/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
+| [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Aaryan9863/Leetcode/tree/master/2029-stone-game-ix) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Aaryan9863/Leetcode/tree/master/2178-maximum-split-of-positive-even-integers) |
@@ -622,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Aaryan9863/Leetcode/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Aaryan9863/Leetcode/tree/master/2029-stone-game-ix) |
 ## Recursion
 |  |
