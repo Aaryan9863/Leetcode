@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Aaryan9863/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Aaryan9863/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0383-ransom-note](https://github.com/Aaryan9863/Leetcode/tree/master/0383-ransom-note) |
+| [0394-decode-string](https://github.com/Aaryan9863/Leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Aaryan9863/Leetcode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Aaryan9863/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Aaryan9863/Leetcode/tree/master/0155-min-stack) |
 | [0316-remove-duplicate-letters](https://github.com/Aaryan9863/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/Aaryan9863/Leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -631,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/Aaryan9863/Leetcode/tree/master/0060-permutation-sequence) |
+| [0394-decode-string](https://github.com/Aaryan9863/Leetcode/tree/master/0394-decode-string) |
 ## Binary Indexed Tree
 |  |
 | ------- |
