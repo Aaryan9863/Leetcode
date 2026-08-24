@@ -1,5 +1,6 @@
 class Solution:
     def longestSubarray(self, nums: list[int], k: int) -> int:
+        #Sliding Window (Majduri wala question)
         def get_prime_factors(n):
             factors=set()
             while n%2==0:
