@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
+| [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/Aaryan9863/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Aaryan9863/Leetcode/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/Aaryan9863/Leetcode/tree/master/0409-longest-palindrome) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Aaryan9863/Leetcode/tree/master/0058-length-of-last-word) |
 | [0068-text-justification](https://github.com/Aaryan9863/Leetcode/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
+| [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0316-remove-duplicate-letters](https://github.com/Aaryan9863/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Aaryan9863/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0383-ransom-note](https://github.com/Aaryan9863/Leetcode/tree/master/0383-ransom-note) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/Aaryan9863/Leetcode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Aaryan9863/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Aaryan9863/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
