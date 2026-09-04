@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/Aaryan9863/Leetcode/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3903-smallest-stable-index-i](https://github.com/Aaryan9863/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/3975-filter-occupied-intervals) |
 ## Dynamic Programming
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Aaryan9863/Leetcode/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [3903-smallest-stable-index-i](https://github.com/Aaryan9863/Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Counting
 |  |
 | ------- |
