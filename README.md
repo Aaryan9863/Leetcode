@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/3975-filter-occupied-intervals) |
+| [3979-maximum-valid-pair-sum](https://github.com/Aaryan9863/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -589,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Aaryan9863/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
+| [3979-maximum-valid-pair-sum](https://github.com/Aaryan9863/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
 ## Memoization
 |  |
 | ------- |
