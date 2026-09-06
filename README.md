@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Aaryan9863/Leetcode/tree/master/0070-climbing-stairs) |
+| [0115-distinct-subsequences](https://github.com/Aaryan9863/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aaryan9863/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aaryan9863/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Aaryan9863/Leetcode/tree/master/0058-length-of-last-word) |
 | [0068-text-justification](https://github.com/Aaryan9863/Leetcode/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
+| [0115-distinct-subsequences](https://github.com/Aaryan9863/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0316-remove-duplicate-letters](https://github.com/Aaryan9863/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/Aaryan9863/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
