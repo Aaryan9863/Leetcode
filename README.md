@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Aaryan9863/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0059-spiral-matrix-ii) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Aaryan9863/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Aaryan9863/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Aaryan9863/Leetcode/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Aaryan9863/Leetcode/tree/master/0058-length-of-last-word) |
 | [0068-text-justification](https://github.com/Aaryan9863/Leetcode/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0164-maximum-gap](https://github.com/Aaryan9863/Leetcode/tree/master/0164-maximum-gap) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Aaryan9863/Leetcode/tree/master/0274-h-index) |
