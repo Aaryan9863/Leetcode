@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1402-reducing-dishes](https://github.com/Aaryan9863/Leetcode/tree/master/1402-reducing-dishes) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aaryan9863/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Aaryan9863/Leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3693-climbing-stairs-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3693-climbing-stairs-ii) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/Aaryan9863/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Aaryan9863/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryan9863/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Aaryan9863/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1817-finding-the-users-active-minutes](https://github.com/Aaryan9863/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1980-find-unique-binary-string](https://github.com/Aaryan9863/Leetcode/tree/master/1980-find-unique-binary-string) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Aaryan9863/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aaryan9863/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Aaryan9863/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [1980-find-unique-binary-string](https://github.com/Aaryan9863/Leetcode/tree/master/1980-find-unique-binary-string) |
@@ -333,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Aaryan9863/Leetcode/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2485-find-the-pivot-integer](https://github.com/Aaryan9863/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [3903-smallest-stable-index-i](https://github.com/Aaryan9863/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -480,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/Aaryan9863/Leetcode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Aaryan9863/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Aaryan9863/Leetcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/Aaryan9863/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
