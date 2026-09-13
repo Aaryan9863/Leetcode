@@ -1,5 +1,7 @@
 class Solution:
     def numSplits(self, s: str) -> int:
+        #My First solution
+        """
         hml={}
         hmr={}
         size=len(s)
@@ -33,5 +35,27 @@ class Solution:
                 del hmr[s[i]]
                 sizer-=1
             if sizer==sizel:
+                ans+=1
+        return ans
+        """
+        #After Removing Redundant lines
+        hml={s[0]:1}
+        hmr={}
+        for ch in s[1:]:
+            hmr[ch]=hmr.get(ch,0)+1
+        sizel=len(hml)
+        sizer=len(hmr)
+        if sizel==sizer:
+            ans=1
+        else:
+            ans=0
+        for ch in s[1:-1]:
+            if ch not in hml:
+                sizel+=1
+                hml[ch]=1
+            hmr[ch]-=1
+            if hmr[ch]==0:
+                sizer-=1
+            if sizel==sizer:
                 ans+=1
         return ans
