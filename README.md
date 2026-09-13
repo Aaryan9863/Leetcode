@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Aaryan9863/Leetcode/tree/master/0136-single-number) |
 | [0164-maximum-gap](https://github.com/Aaryan9863/Leetcode/tree/master/0164-maximum-gap) |
 | [0200-number-of-islands](https://github.com/Aaryan9863/Leetcode/tree/master/0200-number-of-islands) |
+| [0229-majority-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Aaryan9863/Leetcode/tree/master/0274-h-index) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0202-happy-number](https://github.com/Aaryan9863/Leetcode/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0229-majority-element-ii) |
 | [0299-bulls-and-cows](https://github.com/Aaryan9863/Leetcode/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/Aaryan9863/Leetcode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Aaryan9863/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -384,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0164-maximum-gap](https://github.com/Aaryan9863/Leetcode/tree/master/0164-maximum-gap) |
+| [0229-majority-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Aaryan9863/Leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/Aaryan9863/Leetcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/Aaryan9863/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -741,4 +745,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Aaryan9863/Leetcode/tree/master/0202-happy-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
