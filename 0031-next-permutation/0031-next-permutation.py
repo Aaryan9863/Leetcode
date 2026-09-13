@@ -3,8 +3,8 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        n = len(nums)
-        i = n-2
+        n=len(nums)
+        i=n-2
         while i>=0 and nums[i]>=nums[i+1]:
             i-=1
         if i>=0:
