@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Aaryan9863/Leetcode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/Aaryan9863/Leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
@@ -669,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Aaryan9863/Leetcode/tree/master/0031-next-permutation) |
 | [0202-happy-number](https://github.com/Aaryan9863/Leetcode/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Aaryan9863/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/Aaryan9863/Leetcode/tree/master/0443-string-compression) |
