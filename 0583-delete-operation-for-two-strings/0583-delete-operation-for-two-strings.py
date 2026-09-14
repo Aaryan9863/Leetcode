@@ -7,7 +7,7 @@ class Solution:
                 return 0
             if (i,j) in dp:
                 return dp[(i,j)]
-            if word1[i]==word2[j]:
+            elif word1[i]==word2[j]:
                 dp[(i,j)]=1+solve(i+1,j+1)
             else:
                 dp[(i,j)]=max(solve(i+1,j),solve(i,j+1))
