@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/3975-filter-occupied-intervals) |
 | [3979-maximum-valid-pair-sum](https://github.com/Aaryan9863/Leetcode/tree/master/3979-maximum-valid-pair-sum) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Aaryan9863/Leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Dynamic Programming
 |  |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Aaryan9863/Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3945-digit-frequency-score](https://github.com/Aaryan9863/Leetcode/tree/master/3945-digit-frequency-score) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/Aaryan9863/Leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -636,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aaryan9863/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aaryan9863/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 ## Enumeration
 |  |
 | ------- |
