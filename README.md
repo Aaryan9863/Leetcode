@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Aaryan9863/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Aaryan9863/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Aaryan9863/Leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/Aaryan9863/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1927-sum-game](https://github.com/Aaryan9863/Leetcode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Aaryan9863/Leetcode/tree/master/2029-stone-game-ix) |
@@ -728,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0593-valid-square](https://github.com/Aaryan9863/Leetcode/tree/master/0593-valid-square) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/Aaryan9863/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Game Theory
 |  |
 | ------- |
