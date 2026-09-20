@@ -3,6 +3,7 @@ class Solution:
         def check_digits_all(number):
             return all(char in "108" for char in str(abs(number)))
         st=set()
+        @cache
         def solve(s):
             if s in st:
                 return True
