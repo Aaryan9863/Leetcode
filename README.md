@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0552-student-attendance-record-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0552-student-attendance-record-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Aaryan9863/Leetcode/tree/master/0583-delete-operation-for-two-strings) |
 | [0650-2-keys-keyboard](https://github.com/Aaryan9863/Leetcode/tree/master/0650-2-keys-keyboard) |
+| [0788-rotated-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Aaryan9863/Leetcode/tree/master/0877-stone-game) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/Aaryan9863/Leetcode/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0983-minimum-cost-for-tickets](https://github.com/Aaryan9863/Leetcode/tree/master/0983-minimum-cost-for-tickets) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0650-2-keys-keyboard](https://github.com/Aaryan9863/Leetcode/tree/master/0650-2-keys-keyboard) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Aaryan9863/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0781-rabbits-in-forest](https://github.com/Aaryan9863/Leetcode/tree/master/0781-rabbits-in-forest) |
+| [0788-rotated-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Aaryan9863/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Aaryan9863/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
