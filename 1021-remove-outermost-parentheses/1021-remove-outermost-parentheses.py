@@ -11,5 +11,4 @@ class Solution:
                 stack.pop()
                 if stack:
                     ans.append(i)
-
         return ''.join(ans)
