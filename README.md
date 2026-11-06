@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0396-rotate-function](https://github.com/Aaryan9863/Leetcode/tree/master/0396-rotate-function) |
 | [0435-non-overlapping-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0458-poor-pigs](https://github.com/Aaryan9863/Leetcode/tree/master/0458-poor-pigs) |
 | [0494-target-sum](https://github.com/Aaryan9863/Leetcode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/Aaryan9863/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0552-student-attendance-record-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0552-student-attendance-record-ii) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/Aaryan9863/Leetcode/tree/master/0396-rotate-function) |
 | [0445-add-two-numbers-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aaryan9863/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0458-poor-pigs](https://github.com/Aaryan9863/Leetcode/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0556-next-greater-element-iii](https://github.com/Aaryan9863/Leetcode/tree/master/0556-next-greater-element-iii) |
 | [0593-valid-square](https://github.com/Aaryan9863/Leetcode/tree/master/0593-valid-square) |
@@ -750,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0458-poor-pigs](https://github.com/Aaryan9863/Leetcode/tree/master/0458-poor-pigs) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Bucket Sort
 |  |
