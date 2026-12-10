@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Aaryan9863/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/Aaryan9863/Leetcode/tree/master/2126-destroying-asteroids) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Aaryan9863/Leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/Aaryan9863/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2365-task-scheduler-ii](https://github.com/Aaryan9863/Leetcode/tree/master/2365-task-scheduler-ii) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1817-finding-the-users-active-minutes](https://github.com/Aaryan9863/Leetcode/tree/master/1817-finding-the-users-active-minutes) |
 | [1980-find-unique-binary-string](https://github.com/Aaryan9863/Leetcode/tree/master/1980-find-unique-binary-string) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Aaryan9863/Leetcode/tree/master/2008-maximum-earnings-from-taxi) |
+| [2295-replace-elements-in-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2365-task-scheduler-ii](https://github.com/Aaryan9863/Leetcode/tree/master/2365-task-scheduler-ii) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Aaryan9863/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Aaryan9863/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -744,6 +746,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Aaryan9863/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2365-task-scheduler-ii](https://github.com/Aaryan9863/Leetcode/tree/master/2365-task-scheduler-ii) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aaryan9863/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aaryan9863/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
