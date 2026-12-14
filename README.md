@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Aaryan9863/Leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Aaryan9863/Leetcode/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/Aaryan9863/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Aaryan9863/Leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Aaryan9863/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Aaryan9863/Leetcode/tree/master/0055-jump-game) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Aaryan9863/Leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Aaryan9863/Leetcode/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/Aaryan9863/Leetcode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/Aaryan9863/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Aaryan9863/Leetcode/tree/master/0070-climbing-stairs) |
@@ -667,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Aaryan9863/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Aaryan9863/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Aaryan9863/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/Aaryan9863/Leetcode/tree/master/0079-word-search) |
