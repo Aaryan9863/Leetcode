@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aaryan9863/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/Aaryan9863/Leetcode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3556-sum-of-largest-prime-substrings](https://github.com/Aaryan9863/Leetcode/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Aaryan9863/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Aaryan9863/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Aaryan9863/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Aaryan9863/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aaryan9863/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3556-sum-of-largest-prime-substrings](https://github.com/Aaryan9863/Leetcode/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Aaryan9863/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Aaryan9863/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aaryan9863/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Aaryan9863/Leetcode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/Aaryan9863/Leetcode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Aaryan9863/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3556-sum-of-largest-prime-substrings](https://github.com/Aaryan9863/Leetcode/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Aaryan9863/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Aaryan9863/Leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Aaryan9863/Leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/Aaryan9863/Leetcode/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Aaryan9863/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3556-sum-of-largest-prime-substrings](https://github.com/Aaryan9863/Leetcode/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Aaryan9863/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3731-find-missing-elements) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/Aaryan9863/Leetcode/tree/master/3776-minimum-moves-to-balance-circular-array) |
@@ -565,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Aaryan9863/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aaryan9863/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3556-sum-of-largest-prime-substrings](https://github.com/Aaryan9863/Leetcode/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Aaryan9863/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aaryan9863/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Aaryan9863/Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
