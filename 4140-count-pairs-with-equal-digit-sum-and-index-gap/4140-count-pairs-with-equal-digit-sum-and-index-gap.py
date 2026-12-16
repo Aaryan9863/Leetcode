@@ -6,6 +6,7 @@ class Solution:
                 val+=n%10
                 n//=10
             return val
+        """
         size=len(nums)
         hm={}
         for i in range(size):
@@ -25,4 +26,20 @@ class Solution:
                 else:
                     hi=mid
             ans+=len(arr)-lo
+        return ans
+        """
+        n=len(nums)
+        for i in range(n):
+            nums[i]=dig_sum(nums[i])
+        gap=max(1,d)
+        cnt={}
+        ans=0
+        for j in range(gap,n):
+            left=nums[j-gap]
+            if left in cnt:
+                cnt[left]+=1
+            else:
+                cnt[left]=1
+            if nums[j] in cnt:
+                ans+=cnt[nums[j]]
         return ans
