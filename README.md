@@ -306,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2178-maximum-split-of-positive-even-integers](https://github.com/Aaryan9863/Leetcode/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2485-find-the-pivot-integer](https://github.com/Aaryan9863/Leetcode/tree/master/2485-find-the-pivot-integer) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/Aaryan9863/Leetcode/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Aaryan9863/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -566,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Aaryan9863/Leetcode/tree/master/0258-add-digits) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/Aaryan9863/Leetcode/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Aaryan9863/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aaryan9863/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -764,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aaryan9863/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2365-task-scheduler-ii](https://github.com/Aaryan9863/Leetcode/tree/master/2365-task-scheduler-ii) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aaryan9863/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aaryan9863/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/Aaryan9863/Leetcode/tree/master/3987-minimum-total-cost-to-process-all-elements) |
@@ -935,4 +938,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Prime Factorization
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Primality Test
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Sieve Theory
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Aaryan9863/Leetcode/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 <!---LeetCode Topics End-->
