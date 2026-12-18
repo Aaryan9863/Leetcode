@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Aaryan9863/Leetcode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Aaryan9863/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aaryan9863/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/Aaryan9863/Leetcode/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Aaryan9863/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aaryan9863/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Aaryan9863/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -624,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Aaryan9863/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Aaryan9863/Leetcode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/Aaryan9863/Leetcode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/Aaryan9863/Leetcode/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Aaryan9863/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Aaryan9863/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Aaryan9863/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -816,6 +818,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Aaryan9863/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2008-maximum-earnings-from-taxi](https://github.com/Aaryan9863/Leetcode/tree/master/2008-maximum-earnings-from-taxi) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Aaryan9863/Leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/Aaryan9863/Leetcode/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 ## Hash Function
 |  |
 | ------- |
@@ -886,6 +889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Aaryan9863/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Aaryan9863/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3209-number-of-subarrays-with-and-value-of-k](https://github.com/Aaryan9863/Leetcode/tree/master/3209-number-of-subarrays-with-and-value-of-k) |
 ## Merge Sort
 |  |
 | ------- |
