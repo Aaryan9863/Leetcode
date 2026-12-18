@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Aaryan9863/Leetcode/tree/master/1288-remove-covered-intervals) |
 | [1306-jump-game-iii](https://github.com/Aaryan9863/Leetcode/tree/master/1306-jump-game-iii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Aaryan9863/Leetcode/tree/master/1310-xor-queries-of-a-subarray) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Aaryan9863/Leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1331-rank-transform-of-an-array](https://github.com/Aaryan9863/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Aaryan9863/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/Aaryan9863/Leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Aaryan9863/Leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Aaryan9863/Leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1402-reducing-dishes](https://github.com/Aaryan9863/Leetcode/tree/master/1402-reducing-dishes) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Aaryan9863/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -471,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Aaryan9863/Leetcode/tree/master/0781-rabbits-in-forest) |
 | [0860-lemonade-change](https://github.com/Aaryan9863/Leetcode/tree/master/0860-lemonade-change) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Aaryan9863/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Aaryan9863/Leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Aaryan9863/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1400-construct-k-palindrome-strings](https://github.com/Aaryan9863/Leetcode/tree/master/1400-construct-k-palindrome-strings) |
 | [1402-reducing-dishes](https://github.com/Aaryan9863/Leetcode/tree/master/1402-reducing-dishes) |
