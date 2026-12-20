@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Aaryan9863/Leetcode/tree/master/0877-stone-game) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/Aaryan9863/Leetcode/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0983-minimum-cost-for-tickets](https://github.com/Aaryan9863/Leetcode/tree/master/0983-minimum-cost-for-tickets) |
+| [1220-count-vowels-permutation](https://github.com/Aaryan9863/Leetcode/tree/master/1220-count-vowels-permutation) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Aaryan9863/Leetcode/tree/master/1227-airplane-seat-assignment-probability) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Aaryan9863/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Aaryan9863/Leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
